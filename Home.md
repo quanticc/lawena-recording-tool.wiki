@@ -1,6 +1,6 @@
 A simple Java tool which greatly enhances your TF2 image quality for recording purposes, with surprisingly little performance loss compared to other such configurations. Basic recording support with key bindings to facilitate the recording process.
 
-Easy-to-use and no install required. This tool does not interfere with your regular TF2 configuration, HUD or launch options. Requires Steam in order to run.
+Easy-to-use and no install required. This tool does not interfere with your regular TF2 configuration, HUD or launch options. Requires Steam in order to run. Check out more detailed instructions [here](https://github.com/iabarca/lawena-recording-tool/wiki/Instructions)
 
 Original project by Montz, still available at [this repository](http://code.google.com/p/lawenarecordingtool/). Started this fork to support the tf folder structure changes SteamPipe brought without additional configuration or workarounds.
 

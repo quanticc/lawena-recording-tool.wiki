@@ -15,7 +15,7 @@ Features:
 * VDM file support for automatizing your movie recording process. 
 * Comes with full instructions in English and Spanish. 
 
-At examples you can find a list of screenshots and videos recorded with this tool.
+At [examples](http://code.google.com/p/lawenarecordingtool/wiki/Examples) you can find a list of screenshots and videos recorded with this tool.
 
 Graphical .cfg files are almost entirely based on Chris' maxquality config, with very slight tweaks (such as disabling multicore rendering to prevent the game from crashing while viewing demos).
 

@@ -1,10 +1,11 @@
-Just extract the .rar in whichever folder you like. Start Steam and then double click **lawena.jar** to run the tool.
+Just extract the .zip in whichever folder you like. Start Steam and then double click **lawena.exe** to run the tool.
 
-The first time you run it, it will ask you to locate your tf2 directory. It's the one located in "\Steam\steamapps\common\team fortress 2\tf". Choose it and click on the "Open" button. After that, it will ask you to select a directory to store your movie files (everything you record). You can manually edit 'settings.lwf' with the notepad. To use a custom HUD for recording, copy said HUD's resource and scripts folders into "\hud\custom" and then choose Custom HUD in the HUD settings. To use a custom skybox for recording, copy said skybox's .vtf files (not the .vmt files) into "\Skybox" before launching lawena and the tool will automatically detect it and generate a preview for it.
+The first time you run it, it will ask you to locate your tf2 directory. It's the one located in "\Steam\steamapps\common\team fortress 2\tf". Choose it and click on the "Open" button. After that, it will ask you to select a directory to store your movie files (everything you record). You can manually edit 'settings.lwf' with the notepad.
 
 ### Recommendations
 
-* Make a backup of your **cfg** and **custom** folders, just in case.
+* To use a custom HUD for recording, copy said HUD's resource and scripts folders into "\hud\custom" and then choose Custom HUD in the HUD settings.
+* To use a custom skybox for recording, copy said skybox's .vtf files (not the .vmt files) into "\Skybox" before launching lawena and the tool will automatically detect it and generate a preview for it.
 * If you ever need to change the tf or movie directory, simply delete **tfdir.lwf** from your lawena folder and the next time you start the tool, it will ask you again for these folders. 
 
 ### Keybindings

@@ -1,4 +1,4 @@
-These are the patch notes for the [v4-branch](https://www.dropbox.com/sh/lfyio7gxaf1gml3/60WofVl37b/v4/lawena-recording-tool.zip) of lawena Recording Tool
+These are the patch notes for the [v4-branch](https://www.dropbox.com/sh/lfyio7gxaf1gml3/o_vAogSmB7/v4/lawena-recording-tool.v4.zip) of lawena Recording Tool
 
 ### 2013-06-07
 * First auto-update build, includes all resources from v3

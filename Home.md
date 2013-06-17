@@ -1,7 +1,7 @@
 ![lawena Recording Tool](https://dl.dropboxusercontent.com/u/74380/lawena/lawena_splash.png)
 [[Instructions|Instructions]] | [[FAQ|FAQ]] | [[Examples|Examples]] | [[VDMTutorial|VDM Tutorial]]
 
-*VERSION 4.0 IS DONE!!* New interface, particles and support for your custom materials/models/etc.
+_**VERSION 4.0 IS DONE!!**_ New interface, particles and support for your custom materials/models/etc.
 
 Download [latest version](http://code.google.com/p/lawenarecordingtool/downloads/detail?name=lawena-recording-tool.v4.zip)
 
@@ -21,9 +21,8 @@ Features:
  * Steampipe folder structure support.
  * VDM file support for automatizing your movie recording process.
  * Comes with full instructions in English and Spanish.
- * Automatic updates
+ * Automatic updates.
 
- At [[examples|Examples]] you can find a list of screenshots and videos recorded with this tool.
 
 ----------
 

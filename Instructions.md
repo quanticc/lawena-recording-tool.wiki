@@ -1,32 +1,43 @@
-Just extract the .zip in whichever folder you like. Start Steam and then double click **lawena.exe** to run the tool.
+### Installation and use
 
-The first time you run it, it will ask you to locate your tf2 directory. It's the one located in "\Steam\steamapps\common\team fortress 2\tf". Choose it and click on the "Open" button. After that, it will ask you to select a directory to store your movie files (everything you record). You can manually edit 'settings.lwf' with the notepad.
+ * Extract the .zip to a clean folder
+ * Run lawena.exe, the updater should run and it will automatically launch the tool
+ * Your TF2 directory should be auto-detected (you can always change it from the "File" menu in the UI)
+ * Choose your moviefile directory, where the tool will store everything you record
+ * Configure it as you like, also you can save settings to a file and edit them later
+ * Start TF2, lawena will make a backup of your cfg and custom folder while TF2 is running
+ * Load a demo and press P to start recording
+ * When you close TF2, your files should be restored (there should be no "lwrt" folders inside your tf folder)
 
-### Recommendations
+### Adding custom resources
 
-* To use a custom HUD for recording, copy said HUD's resource and scripts folders into "\hud\custom" and then choose Custom HUD in the HUD settings.
-* To use a custom skybox for recording, copy said skybox's .vtf files (not the .vmt files) into "\Skybox" before launching lawena and the tool will automatically detect it and generate a preview for it.
-* If you ever need to change the tf or movie directory, simply delete **tfdir.lwf** from your lawena folder and the next time you start the tool, it will ask you again for these folders. 
+ * This version will detect all VPKs and folders inside your "tf/custom" folder, so just by having your files there you'll have the option to load them when lawena launches TF2
+ * You can also use the "custom" folder of lawena, where some default VPK were included to show how it works
+ * If you select your custom HUD in the custom resources list, you'll have to select "Custom" as your selected HUD option or there could be conflicts
+ * If you want to add extra skyboxes, put the .vtf files (not the .vmt) inside the "skybox" folder of lawena and it will load along the included
+
+### Troubleshooting
+
+ * If lawena is not closed properly, running it once should restore all folders. Your files are inside the "lwrtcfg" and "lwrtcustom" folders
+ * Please report any [issue](https://github.com/iabarca/lawena-recording-tool/issues) you might find. Also you can use that same page to suggest new features.
 
 ### Keybindings
 
-The tool provides the following bindings:
-
-* **Numpad Plus** - Switch to third person
-* **Numpad Minus** - Switch back to first person
-* **Numpad 2** - Back view (only in third person)
-* **Numpad 8** - Front view (only in third person)
-* **Numpad 5** - Toggle camera distance (only in third person)
-* **Numpad 0** - Toggle camera pitch (only in third person)
-* **Numpad 1** - Back-Left view (only in third person)
-* **Numpad 4** - Left view (only in third person)
-* **Numpad 7** - Front-Left view (only in third person)
-* **Numpad 3** - Back-Right view (only in third person)
-* **Numpad 6** - Right view (only in third person)
-* **Numpad 9** - Front-Right view (only in third person)
-* **N** - Locks viewmodels so that if they were enabled when you press the key, they stay on and can't be disabled, and viceversa. This setting is overridden by restarting TF2
-* **M** - Locks default crosshair so that it cannot be changed. This setting is overridden by restarting TF2
-* **R** - Enables/disables ragdolls.
-* **UP ARROW** - Increases the recording frame rate
-* **DOWN ARROW** - Decreases the recording frame rate
-* **P** - Starts recording a series of .tga files and their respective .wav file. Each series is named XY_ where X is a letter and Y is a number between 1 and 15. This same key stops recording. All .tga and .wav files are recorded to the folder of your choosing. 
+ * Numpad Plus - Switch to third person
+ * Numpad Minus - Switch back to first person
+ * Numpad 2 - Back view (only in third person)
+ * Numpad 8 - Front view (only in third person)
+ * Numpad 5 - Toggle camera distance (only in third person)
+ * Numpad 0 - Toggle camera pitch (only in third person)
+ * Numpad 1 - Back-Left view (only in third person)
+ * Numpad 4 - Left view (only in third person)
+ * Numpad 7 - Front-Left view (only in third person)
+ * Numpad 3 - Back-Right view (only in third person)
+ * Numpad 6 - Right view (only in third person)
+ * Numpad 9 - Front-Right view (only in third person)
+ * N - Locks viewmodels so that if they were enabled when you press the key, they stay on and can't be disabled, and viceversa. This setting is overridden by restarting TF2
+ * M - Locks default crosshair so that it cannot be changed. This setting is overridden by restarting TF2
+ * R - Enables/disables ragdolls.
+ * UP ARROW - Increases the recording frame rate
+ * DOWN ARROW - Decreases the recording frame rate
+ * P - Starts recording a series of .tga files and their respective .wav file. Each series is named XY`_` where X is a letter and Y is a number between 1 and 15. This same key stops recording. All .tga and .wav files are recorded to the folder of your choosing.

@@ -22,7 +22,7 @@ When you click the 'Browse...' button, you will be prompted to select one of the
 
 ![VDM Panel 2](https://dl.dropboxusercontent.com/u/74380/lawena/vdmpanel2.png)
 
-Once you're done, you simply press 'Create VDM files', and the files will be generated for you. The good thing is that the files are linked together by _playdemo_ commands at the end, so now all you have to do is start TF2 through lawena, play the first demo in the list and voilá, *all the clips from all the demos in the list will be recorded automatically with no downtime in between* (the VDM files are made so every time a clip finishes recording, it skips to the next clip's first tick immediately). You can simply go take a walk and when you come back, all your clips will be recorded :D
+Once you're done, you simply press 'Create VDM files', and the files will be generated for you. The good thing is that the files are linked together by _playdemo_ commands at the end, so now all you have to do is start TF2 through lawena, play the first demo in the list and voilá, **all the clips from all the demos in the list will be recorded automatically with no downtime in between** (the VDM files are made so every time a clip finishes recording, it skips to the next clip's first tick immediately). You can simply go take a walk and when you come back, all your clips will be recorded :D
 
 Keep in mind that a VDM file with the same name as a .dem file will be executed every time you play that demo, so with that in mind, I added a 'Clear VDM files' button to delete all VDM files in your tf folder.
 

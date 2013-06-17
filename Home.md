@@ -32,9 +32,7 @@ Graphical .cfg files are almost entirely based on Chris' maxquality config, with
 
 Built-in HUDs are mostly based on broesel's medic movieHUD and his continuation of m0rehud, some elements borrowed, some modified, some disabled altogether. Some things borrowed from Barrakketh's continuation of pvhud. Most Skyboxes are from GameBanana, made by komaokc, and the rest are from the Pldx recording tool.
 
-CHRIS' WEBSITE:  http://www.fakkelbrigade.eu/chris/configs/
-BROESEL'S PROJECT WEBSITE: http://code.google.com/p/broeselhud/
-PVHUD: http://www.ozfortress.com/showthread.php?t=42719
+[CHRIS' WEBSITE](http://www.fakkelbrigade.eu/chris/configs/) | [BROESEL'S PROJECT WEBSITE](http://code.google.com/p/broeselhud/) | [PVHUD](http://www.ozfortress.com/showthread.php?t=42719)
 
 ----------
 

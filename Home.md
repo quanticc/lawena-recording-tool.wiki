@@ -1,4 +1,4 @@
-![lawena Recording Tool](https://dl.dropboxusercontent.com/u/74380/lawena/lawena_splash.png)
+![lawena Recording Tool](http://i.imgur.com/dlRdaeA.png)
 [[Instructions|Instructions]] | [[FAQ|FAQ]] | [[Examples|Examples]] | [[VDM Tutorial|VDMTutorial]]
 
 _**VERSION 4.0 IS DONE!!**_ New interface, particles and support for your custom materials/models/etc.
@@ -9,7 +9,7 @@ A simple [Java](http://www.java.com/download/) tool which greatly enhances your 
 
 Easy-to-use and no install required. This tool does not interfere with your regular TF2 configuration, HUD or launch options. Requires Steam in order to run.
 
-![Screenshot](https://dl.dropboxusercontent.com/u/74380/lawena/screenshot.png)
+![Screenshot](http://i.imgur.com/JGfZ1fn.png)
 
 ### Features
 

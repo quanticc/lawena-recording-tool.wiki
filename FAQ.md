@@ -8,7 +8,7 @@ If you are using version 3.1.1, fix this error by extracting [this](https://www.
 
 **The tool is asking me for permission to edit my registry! Is this normal?**
 
-Yes, it's the only way to ensure that you recover your previous directx level on tf2. Otherwise, you'll be stuck at dxlevel 98. (the key is HKEY_CURRENT`_`USER\Software\Valve\Source\tf\Settings\DXLevel`_`V1)
+Yes, it's the only way to ensure that you recover your previous directx level on tf2. Otherwise, you'll be stuck at dxlevel 98. (the key is HKEY_CURRENT_USER\Software\Valve\Source\tf\Settings\DXLevel_V1)
 
 **I ran TF2 through the tool, and when I tried to run it normally afterwards, my whole config was gone! What can I do to recover it?**
 

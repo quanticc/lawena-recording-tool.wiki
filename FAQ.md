@@ -1,10 +1,14 @@
+**Lawena is not replacing my cfg and/or HUD files correctly, and I'm getting a "AccessDeniedException?" in the log! What's wrong?**
+
+When replacing files, sometimes the tool encounters a process that is blocking a folder (like tf/cfg or tf/custom) from being moved, failing to put lawena's files into TF2. Most of the time it's explorer.exe, in which case you could try killing/relaunching it from the Task Manager. If that does not help, try relogging or restarting. Sorry for this inconvenience while I work on a definitive fix. 
+
 **TF2 is crashing when it's run from the tool! What can I do?**
 
 First, *Validate* your game cache and retry. It solves almost all crashing issues reported yet. If it persists, contact me in Steam or report an [issue](https://github.com/iabarca/lawena-recording-tool/issues) with the lawena.log file that the tool created and we'll figure it out together.
 
 **When I load a demo my TF2 crashes with this message: "Engine error: Model models/Gibs/wood_gib01e.mdl not found and models/error.mdl couldn't be loaded"**
 
-If you are using version 3.1.1, fix this error by extracting [this](https://www.dropbox.com/sh/lfyio7gxaf1gml3/VmgfVWlY-m/default_cfgs.zip) file to your lawena folder. That error is caused if lawena is missing some default cfg files.
+If you are using version 3.1.1, fix this error by extracting [this](https://www.dropbox.com/sh/lfyio7gxaf1gml3/VmgfVWlY-m/default_cfgs.zip) file to your lawena folder. That error is caused if lawena is missing some default cfg files. This issue comes fixed in v4.
 
 **The tool is asking me for permission to edit my registry! Is this normal?**
 

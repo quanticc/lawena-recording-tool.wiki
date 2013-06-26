@@ -9,7 +9,7 @@ A simple [Java](http://www.java.com/download/) tool which greatly enhances your 
 
 Easy-to-use and no install required. This tool does not interfere with your regular TF2 configuration, HUD or launch options. Requires Steam in order to run.
 
-![Screenshot](http://i.imgur.com/JGfZ1fn.png)
+![Screenshot](http://i.imgur.com/mYnLYcT.png)
 
 ### Features
 

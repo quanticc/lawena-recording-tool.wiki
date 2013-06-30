@@ -1,9 +1,9 @@
-I know some people have trouble when rendering, the video is not synchronized with the audio. Well, it's easy to fix.
+I know some people have trouble when rendering that might be cause if the video is not synchronized with the audio. Well, it's easy to fix.
 
 First to all, we need [VirtualDub](http://www.virtualdub.org/), and lawena, obviously.
 Assuming you know how to record with lawena, go to step 1 (if you don't know how, go to [Instructions](https://github.com/iabarca/lawena-recording-tool/wiki/Instructions)).
 
-*  Open lawena an select the frame rate (FPS)
+*  Open lawena and select the frame rate (FPS)
 ![1](http://i.imgur.com/RDGq2QW.jpg)
 
 Start TF2 and Record your frags.
@@ -19,7 +19,7 @@ When you finish, go to your movies folder, you'll see a lot of .tga files, we ne
 
 ![4](http://i.imgur.com/9BFk1YU.jpg)
 
-*  When VirtualDub finish, we need select the audio file, go to **Audio>Audio** from other file...
+*  When VirtualDub finishes, we need to select the audio file, go to **Audio>Audio** from other file...
 
 ![5](http://i.imgur.com/qjeFEcG.jpg) 
 
@@ -37,10 +37,10 @@ And select the option _Change so video and audio..._ Like the image, and hit OK.
 
 _Note: The value depends of your settings._
 
-* Now you can render, i recommend render as uncompressed AVI file (if you want to change this, go to **video>compression**)
+* Now you can render, I recommend rendering as uncompressed AVI file (if you want to change this, go to **video>compression**)
 
 ![9](http://i.imgur.com/5KAFCy1.jpg)
 
-Now, wait until it finish.
+Now, wait until it's finished.
 
 ![10](http://i.imgur.com/iOGuEkH.jpg)

@@ -16,7 +16,7 @@ Easy-to-use and no install required. This tool does not interfere with your regu
  * Insane max quality graphics configuration. 
  * Recorded files are saved to the directory of your choosing for comfort and order.
  * Options to enable/disable various game elements which may be unnecessary in the context of a movie.
- * Includes 3 built-in moviehuds with different levels of simplicity.
+ * Includes built-in moviehuds with different levels of simplicity.
  * Supports custom HUDs/materials/models/etc to add a personal touch to your movies.
  * Includes a set of built-in skyboxes, and supports custom skyboxes via simple drag-and-drop.
  * Steampipe folder structure support.
@@ -38,15 +38,16 @@ Built-in HUDs are mostly based on broesel's medic movieHUD and his continuation 
 
 Comments from people who have used the tool:
 
- * http://etf2l.org/forum/general/topic-16841/page-22/
+ * http://teamfortress.tv/forum/thread/9748-lawena-v4-0-is-out
+ * http://etf2l.org/forum/general/topic-16841/page-23/
  * http://ozfortress.com/showthread.php?t=45687&page=5
 
 ----------
 
-This project was started by Montz and is currently maintained by [Quantic](http://steamcommunity.com/id/thepropane). (June 2013)
+This project was started by Montz and is currently maintained by [http://steamcommunity.com/id/thepropane Quantic]. (June 2013)
 
 Very special thanks to:
-Maidos, mondoman712, pantro, rodo, deLiz, Aron, LucasMenOfValor, Andrew (nosoop), Chris, Broesel, Barrakketh, povohat, m0re, Casual, compleat, Darien, Lucas, nintentofu, komaokc and the eXtelevision staff.
+NPSQ, Maidos, mondoman712, pantro, rodo, deLiz, Aron, LucasMenOfValor, Andrew (nosoop), Chris, Broesel, Barrakketh, povohat, m0re, Casual, compleat, Darien, Lucas, nintentofu, komaokc and the eXtelevision staff.
 
 ----------
 [[Version History|VersionHistory]]

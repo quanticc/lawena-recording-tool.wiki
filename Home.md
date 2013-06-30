@@ -44,7 +44,7 @@ Comments from people who have used the tool:
 
 ----------
 
-This project was started by Montz and is currently maintained by [http://steamcommunity.com/id/thepropane Quantic]. (June 2013)
+This project was started by Montz and is currently maintained by [Quantic](http://steamcommunity.com/id/thepropane). (June 2013)
 
 Very special thanks to:
 NPSQ, Maidos, mondoman712, pantro, rodo, deLiz, Aron, LucasMenOfValor, Andrew (nosoop), Chris, Broesel, Barrakketh, povohat, m0re, Casual, compleat, Darien, Lucas, nintentofu, komaokc and the eXtelevision staff.

@@ -24,7 +24,7 @@ Easy-to-use and no install required. This tool does not interfere with your regu
 * Supports custom HUDs/materials/models/etc to add a personal touch to your movies.
 * Includes a set of built-in skyboxes, and supports custom skyboxes via simple drag-and-drop.
 * SteamPipe folder structure support.
-* [VDM](../VDMtutorial) file support for automatic movie recording process.
+* [VDM](../VDMTutorial) file support for automatic movie recording process.
 * [SrcDemo2](http://code.google.com/p/srcdemo2/) support.
 
 ## Known Issues

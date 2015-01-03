@@ -12,6 +12,7 @@ This is a list of stuff I have in mind for the project. Sadly, I don't have all 
 * Frame segment compilation through VirtualDub or avidemux
 * AVI encoding through HandBrake or similar
 * Update notices and update previews
+* Externalizing some strings for translation
 * CS:GO support
 
 ## 4.1.x

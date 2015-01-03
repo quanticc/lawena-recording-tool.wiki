@@ -1,5 +1,3 @@
-# Roadmap
-
 This is a list of stuff I have in mind for the project. Sadly, I don't have all the time I once had so I'm dumping my plans here in hope someone can help me to make the tool more useful. First, the current branch setup:
 
 * `v4.x` &mdash; This branch tracks the progress towards next 4.x release, in this case, v4.2.0
@@ -14,6 +12,7 @@ This is a list of stuff I have in mind for the project. Sadly, I don't have all 
 * Frame segment compilation through VirtualDub or avidemux
 * AVI encoding through HandBrake or similar
 * Update notices and update previews
+* CS:GO support
 
 ## 4.1.x
 * Next releases should only contain critical fixes as development moves towards 4.2.0

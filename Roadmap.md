@@ -2,7 +2,7 @@ This is a list of stuff I have in mind for the project. Sadly, I don't have all 
 
 * `v4.x` &mdash; This branch tracks the progress towards next 4.x release, in this case, v4.2.0
 * `v4.1.x` &mdash; This branch is for maintenance of v4.1.x series only.
-* `master` &mdash; Current stale branch, it's old now. Check `v4.1.x` if you want stable stuff.
+* `master` &mdash; Currently stale branch, it's old now. Check `v4.1.x` if you want stable stuff.
 
 ## 4.2.0
 * Using symbolic links instead of file copying

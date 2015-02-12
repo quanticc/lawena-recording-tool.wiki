@@ -1,11 +1,6 @@
 ![Lawena Recording Tool](http://i.imgur.com/dlRdaeA.png)
 
-**Version 4.1 Released** Rebuilt included HUDs (killnotices & medic)
-
-**Downloads:** 
-[Recommended Release](https://github.com/iabarca/lawena-recording-tool/releases/latest) (v4.1.5 - 24.1 MB zip file)
-
-**Please read our [Instructions and FAQ](../Instructions) before asking for help, also check out the [Known Issues](http://code.google.com/p/lawenarecordingtool/#Known_Issues) below!**
+**Please read our [Instructions and FAQ](../Instructions) before asking for help, also check out the [Known Issues](#Known_Issues) below!**
 
 ## What's this?
 
@@ -33,6 +28,7 @@ Easy-to-use and no install required. This tool does not interfere with your regu
 * Selecting your own custom/mystuff/cfg files to load into TF2 can cause loss of recording quality and lawena's keybindings.
 * Some keybindings might be missing, an alternative is to type "startrecording" into the console, otherwise check out you're not playing a demo that rebinds some keys and if it does, edit recbindings.cfg inside lawena cfg folder accordingly to solve it.
 * Custom HUDs can trigger a "Failed to restore files" due to a locked file (Steam/Windows issue?). In case your custom files somehow get misplaced and disappear upon restoring, there are backup archives of your custom files in your tf folder named lawena-user._timestamp_.bak.zip.
+* Choosing a movie/recording folder with special characters like brackets or accents might confuse Source Recorder and not save any frames. Use simpler path names.
 
 
 ## Credits
@@ -50,7 +46,5 @@ In case of issues, questions or feature requests you should [create a GitHub iss
 ## Version History
 
 Releases through the auto-updater: https://github.com/iabarca/lawena-recording-tool/releases
-
 Latest changes to repository: https://github.com/iabarca/lawena-recording-tool/commits
-
 Older releases by Montz: [VersionHistory here](../VersionHistory)

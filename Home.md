@@ -41,4 +41,4 @@ Most Skyboxes are from [komaokc](http://gamebanana.com/members/submissions/textu
 
 This project was started by Montz and is currently maintained by [Quantic](http://steamcommunity.com/id/thepropane). (since June 2013)
 
-In case of issues, questions or feature requests you should [create a GitHub issue](https://github.com/iabarca/lawena-recording-tool/issues) or ask me via [Gitter chat](https://gitter.im/iabarca/lawena-recording-tool). I don't monitor forum threads anymore.
+In case of issues, questions or feature requests you should [create a GitHub issue](https://github.com/iabarca/lawena-recording-tool/issues) or ask me via [Gitter chat](https://gitter.im/iabarca/lawena-recording-tool?utm_source=share-link&utm_medium=link&utm_campaign=share-link). I don't monitor forum threads anymore.

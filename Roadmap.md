@@ -4,6 +4,10 @@ This is a list of stuff I have in mind for the project. Sadly, I don't have all 
 * `v4.1.x` &mdash; This branch is for maintenance of v4.1.x series only.
 * `master` &mdash; Currently stale branch, it's old now. Check `v4.1.x` if you want stable stuff.
 
+## Backlog
+List of features that might be nice to have implemented
+* 3rd-person keybinds for people without numeric keypad, for instance using Alt+ or Ctrl+ some other key
+
 ## 4.2.0
 * Using symbolic links instead of file copying
 * Better VDM/demo interface

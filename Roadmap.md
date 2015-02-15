@@ -5,8 +5,10 @@ This is a list of stuff I have in mind for the project. Sadly, I don't have all 
 * `master` &mdash; Currently stale branch, it's old now. Check `v4.1.x` if you want stable stuff.
 
 ## Backlog
-List of features that might be nice to have implemented
+List of features that would be nice to have implemented
 * 3rd-person keybinds for people without numeric keypad, for instance using Alt+ or Ctrl+ some other key
+* Allow the user to rearrange the binds easily
+* Notify users of recent changes from within the program
 
 ## 4.2.0
 * Using symbolic links instead of file copying

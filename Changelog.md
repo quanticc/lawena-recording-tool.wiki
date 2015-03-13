@@ -1,6 +1,4 @@
-This is the version history for each incremental build or release.
-
-# Current updater branch (``release-v4.1``)
+# Current branch ``release-v4.1``
 
 ### 4.1.6 [2015-01-27]
 * Better HUD detection, it should no longer incorrectly mark some custom folders as 'hud'

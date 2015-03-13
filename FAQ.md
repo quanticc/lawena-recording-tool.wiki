@@ -16,7 +16,9 @@ Yes, it's the only way to ensure that you recover your previous DirectX level on
 
 ### I ran TF2 through the tool, and when I tried to run it normally afterwards, my whole config was gone! What can I do to recover it?
 
-Just open the tool once again and then close it. That should restore your cfg, hud and sounds to normal. UNDER NO CIRCUMSTANCE SHOULD YOU EVER DELETE FOLDERS WITH NAMES THAT START WITH 'lwrt'.
+Just open the tool once again and then close it. That should restore your cfg, hud and sounds to normal. If it doesn't check the Troubleshooting section in [[Instructions|Instructions]] and follow those steps.
+
+**UNDER NO CIRCUMSTANCE SHOULD YOU EVER DELETE FOLDERS WITH NAMES THAT START WITH 'lwrt'**
 
 ### The tool is running lots of vbscripts! Is this normal?
 

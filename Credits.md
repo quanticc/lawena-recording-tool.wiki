@@ -6,6 +6,4 @@ Built-in HUDs like Killnotices only and Medic HUD were made for Lawena by [mih](
 
 Most Skyboxes are from [komaokc](http://gamebanana.com/members/submissions/textures/289553) and the rest are from the PLDX recording tool.
 
-This project was started by Montz and is currently maintained by [Quantic](http://steamcommunity.com/id/thepropane). (since June 2013)
-
-In case of issues, questions or feature requests you should [create a GitHub issue](https://github.com/iabarca/lawena-recording-tool/issues) or ask me via [Gitter chat](https://gitter.im/iabarca/lawena-recording-tool?utm_source=share-link&utm_medium=link&utm_campaign=share-link). I don't monitor forum threads anymore.
+This free and open-source project was started by Montz, is currently maintained by [Quantic](http://steamcommunity.com/id/thepropane). (since June 2013) and it's licensed by the [GNU GPL v3](http://www.gnu.org/licenses/gpl.html).

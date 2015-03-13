@@ -1,4 +1,120 @@
-***4.0 [2013-06-16]***
+This is the version history for each incremental build or release.
+
+# v4.x series (``release-v4.1`` updater branch)
+
+### 4.1.6 [2015-01-27]
+* Better HUD detection, it should no longer incorrectly mark some custom folders as 'hud'
+* Improved user feedback on folder changes (#51)
+* Allow custom Steam folder locations without the need of registry
+* Fixes a randomly occurring error while loading skyboxes
+
+### 4.1.5 [2014-10-09]
+* Removed target ID floating health (#46)
+* Corrected typo in record bindings file (#43)
+* Improved zip backup generation, fixing big folder issues (#40)
+* Minor fixes in code
+
+### 4.1.4 [2014-09-05]
+* Custom launch options (available in the advanced menu)
+* Quick fix for a distribution issue in 4.1.3
+
+### 4.1.3 [2014-08-30]
+* Added a way to select what movie segments to delete
+* Allowing user custom settings in settings.cfg
+* Better SrcDemo2 compatibility (#36)
+* Added JPEG output support when interacting with Source Recorder (#37)
+* Better file restoring (#38)
+* Creating emergency backups in case restore goes wrong
+
+### 4.1.2 [2014-04-30]
+* More panels made invisible in killnotices and medic HUDs
+
+### 4.1.1 [2014-04-29]
+* Updated ctf elements for killnotices and medic HUD
+* Removed remaining panels in killnotices HUD
+* Disabling toggle command when disabling crosshair switching (#13)
+
+### 4.1.0 [2014-04-24]
+* Killnotices and medic HUD rebuilt from scratch, removed 'full' HUD
+* Attempting to resolve hud font files deletion issues while restoring
+* Add default skybox folder & deleting skybox.vpk (#31)
+* Better performance when TF2 is out of focus (#32)
+
+### 4.0.10 [2013-10-19]
+* Added sysinternals handle utility
+* Minor UI fixes
+
+### 4.0.9 [2013-10-16]
+* Closing open handles before and after TF2 is run (#24)
+* Added option to switch updater branches
+
+### 4.0.8 [2013-10-10]
+* Added option to enable/disable player model in hud
+
+### 4.0.7 [2013-09-30]
+* Fixes sound out of sync using VDM files
+* Hidden new portrait confirm dialog
+
+### 4.0.6 [2013-08-18]
+* Fixed minor issue if dxlevel was not set
+* Added second method to detect HL2 process
+* Minor UI layout fix
+
+### 4.0.5 [2013-08-08]
+* Skipping movie files that can't be deleted instead of aborting
+* Now copying dragged folders to lawena/custom, filtering those unneeded
+* Fixed copying skipping some files
+* Fixes a movie path change bug
+* Added a few keybindings to hide deathnotices and entire HUD
+* Added help config
+* Added option to control cl_hud_minmode (#9)
+* Lower log verbosity
+* Allow particles folders to be copied into custom by drag and drop
+* Fixed missing splash image
+* Added some files to allow use of default HUD
+* Particles can now be individually loaded, using the advanced menu
+* TF2 launch timeout can now be edited or disabled
+* Added setting to include -insecure to launch options
+* Added new advanced options
+* Asking for confirmation on delete actions
+* Fixes custom HUD selection handling (#14)
+* Unlocks viewmodel_fov spinner
+* Added a fix for some users having trouble with VDMs and SrcDemo2
+
+### 4.0.4 [2013-07-03]
+* Fixed exception if clear tick button was pressed with empty table
+* Improved UX of custom resources table
+* Added information about the selected demo in VDM tab
+* Added drag and drop functionality to custom resources table
+* Fixed not resetting movie folder when reverting settings to default
+* Added more checks to custom hud loading
+* Better custom hud folder handling, tweaked layout a bit
+* Now using tasklist to check if tf2 is running under windows
+* Avoid interrupting launch if there is no tf/custom folder
+
+### 4.0.3 [2013-06-30]
+* Don't restore files if lawena closes while TF2 is running
+* Added more options and feedback to VDM generation
+* Fixed recording regression (#8)
+
+### 4.0.2 [2013-06-26]
+* Added base files for OSX support
+* Fixed problem generating VDM files
+* Better settings and custom stuff handling
+* Small custom paths tweaks
+* Added basic help links and about dialog
+* Fixed issue with progressbar while loading skyboxes
+* Added class configs to ensure that settings stay when playing demos
+* Fixed a regression where recording across multiple demos did not work
+* Fixed a ui issue, added more feedback if lawena fails to replace files
+
+### 4.0.1 [2013-06-17]
+* Fixed missing files causing engine crash (#6)
+* Custom content improved UX
+* Fixed exception when attempting to create vdm files
+* Fixed exception while loading custom folders
+
+### 4.0 [2013-06-16]
 * Renewed user interface
 * Supports custom materials/models/skins/etc as folders or VPKs
 * Fixes a missing models TF2 crash on demo playback
@@ -7,7 +123,9 @@
 * Auto-updates using the launcher
 * Linux TF2 support
 
-***3.1.1 [2013-05-25]***
+# Older versions
+
+### 3.1.1 [2013-05-25]
 * Supports Steampipe folder structure
 * Included thirdperson binds (numpad keys)
 * Fixes various HUD layout issues (KOTH bug, etc.)
@@ -16,7 +134,7 @@
 * Set mat_queue_mode to 0 as default in config
 * Generate logfiles if something goes wrong
 
-***3.0 [2012-02-08]***
+### 3.0 [2012-02-08]
 * Made movie directory selectable
 * Added support for skyboxes and VDM files
 * The tool now scans your movie folder and starts recording from the next letter, no longer overwriting your previous recordings
@@ -26,13 +144,13 @@
 * Other minor bug fixes and HUD tweaks
 * Changed bind to start recording from F12 to P
 
-***2.3 [2011-05-27]***
+### 2.3 [2011-05-27]
 * Fixed major bug that prevented some people from starting tf2 via the tool
 * Added option to disable motion blur and to delete all recorded files
 * Other minor bug fixes and HUD tweaks
 * Added config restore on startup.
 
-***2.2 [2011-05-17]***
+### 2.2 [2011-05-17]
 * Configuration 'leaking' due to steam cloud fixed (added option to disable steam cloud by default)
 * WinXP issue fixed
 * Added viewmodel fov toggle
@@ -40,21 +158,21 @@
 * Minor cfg changes
 * Removed annoying clapping noises from main menu
 
-***2.12 [2011-05-10]***
+### 2.12 [2011-05-10]
 * Quickfix for medic HUD and crosshair issues 
 
-***2.11 [2011-05-09]***
+### 2.11 [2011-05-09]
 * Added support for demos that were recorded before the hatless update
 * Integrated viewmodel and crosshair lock options into the GUI
 * Fixed a lingering cfg issue
 * Changes to spectator mode in both medic and killnotices HUDs
 * Added two recording bindings
 
-***2.01 [2011-05-07]***
-* Added access to steam while running tf2 from the tool and fixed a bug that caused crashes when playing demos after the replay update
+### 2.01 [2011-05-07]
+* Added access to steam while running TF2 from the tool and fixed a bug that caused crashes when playing demos after the replay update
 
-***2.0 [2011-05-05]***
+### 2.0 [2011-05-05]
 * Added GUI and rewrote the whole thing in Java
 
-***1.0 [2011-04-28]***
+### 1.0 [2011-04-28]
 * First version, .bat file bundle.

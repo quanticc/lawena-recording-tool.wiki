@@ -11,15 +11,15 @@ List of features that would be nice to have implemented
 * Notify users of recent changes from within the program
 
 ## 4.2.0
-* Using symbolic links instead of file copying
-* Better VDM/demo interface
-* Profiles support
-* SrcDemo2 integration
-* Frame segment compilation through VirtualDub or avidemux
-* AVI encoding through HandBrake or similar
-* Update notices and update previews
-* Externalizing some strings for translation
-* CS:GO support
+- [*] Using symbolic links instead of file copying
+- [*] Better VDM/demo interface
+- [*] SrcDemo2 integration
+- [*] CS:GO support
+- [*] Externalizing some strings for translation
+- [*] Profiles support
+- [ ] Frame segment compilation through VirtualDub or avidemux
+- [ ] AVI encoding through HandBrake or similar
+- [ ] Update notices and update previews
 
 ## 4.1.x
 * Next releases should only contain critical fixes as development moves towards 4.2.0

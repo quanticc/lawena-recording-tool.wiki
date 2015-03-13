@@ -1,6 +1,10 @@
 **Lawena is not replacing my cfg and/or HUD files correctly, and I'm getting a "AccessDeniedException?" in the log! What's wrong?**
 
-When replacing files, sometimes the tool encounters a process that is blocking a folder (like tf/cfg or tf/custom) from being moved, failing to put lawena's files into TF2. Most of the time it's explorer.exe, in which case you could try killing/relaunching it from the Task Manager. If that does not help, try relogging or restarting. Sorry for this inconvenience while I work on a definitive fix. 
+When replacing files, sometimes the tool encounters a process that is blocking a folder (like tf/cfg or tf/custom) from being moved, failing to put lawena's files into TF2. Most of the time it's explorer.exe, in which case you could try killing/relaunching it from the Task Manager. If that does not help, try relogging or restarting. Sorry for this inconvenience while I work on a definitive fix.
+
+**The P key to record does not work anymore! How can I fix this?**
+
+It is possible that the P bind is lost due to own scripts or demos (since they record all commands you use). So please rebind the key using the console by typing "bind p startrecording" (no quotes) and it should work fine.
 
 **TF2 is crashing when it's run from the tool! What can I do?**
 

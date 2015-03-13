@@ -1,14 +1,10 @@
 ![Lawena Recording Tool](http://i.imgur.com/dlRdaeA.png)
 
-**Please read our [[Instructions|Instructions]] and [[FAQ|FAQ]] before asking for help, also check out the [Known Issues](#known-issues) below!**
-
 # What's this?
 
 A simple [Java 7+](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) tool which greatly enhances your TF2 image quality for recording purposes, with surprisingly little performance loss compared to other such configurations. Basic recording support with key bindings to facilitate the recording process.
 
 Easy-to-use and no install required. This tool does not interfere with your regular TF2 configuration, HUD or launch options. Requires [Steam](https://steamcommunity.com/) in order to run.
-
-![Main Window Preview](http://i.imgur.com/kXHsYDu.png)
 
 # Features
 
@@ -29,16 +25,3 @@ Easy-to-use and no install required. This tool does not interfere with your regu
 * Some keybindings might be missing, an alternative is to type ``startrecording`` into the console, otherwise check out you're not playing a demo that rebinds some keys and if it does, edit ``recbindings.cfg`` inside lawena ``cfg`` folder accordingly to solve it.
 * Custom HUDs can trigger a "Failed to restore files" due to Windows locking a custom font file. In case your custom files somehow get misplaced and disappear upon restoring, there are backup archives of your custom files in your ``tf`` folder named lawena-user._timestamp_.bak.zip.
 * Choosing a movie/recording folder with special characters like brackets or accents might confuse Source Recorder and not save any frames. Use simpler path names.
-
-
-# Credits
-
-Graphical ``.cfg`` files are almost entirely based on [Chris' maxquality](https://chrisdown.name/tf2/) config, with very slight tweaks (such as disabling multicore rendering to prevent the game from crashing while viewing demos).
-
-Built-in HUDs like Killnotices only and Medic HUD were made for Lawena by [mih](http://steamcommunity.com/profiles/76561198023136325) and they are hosted in this [GitHub repo](https://github.com/Kuw/recordinghuds). Thank you very much.
-
-Most Skyboxes are from [komaokc](http://gamebanana.com/members/submissions/textures/289553) and the rest are from the PLDX recording tool.
-
-This project was started by Montz and is currently maintained by [Quantic](http://steamcommunity.com/id/thepropane). (since June 2013)
-
-In case of issues, questions or feature requests you should [create a GitHub issue](https://github.com/iabarca/lawena-recording-tool/issues) or ask me via [Gitter chat](https://gitter.im/iabarca/lawena-recording-tool?utm_source=share-link&utm_medium=link&utm_campaign=share-link). I don't monitor forum threads anymore.

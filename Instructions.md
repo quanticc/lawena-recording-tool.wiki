@@ -20,11 +20,12 @@
 
 * If Lawena is not closed properly, running it once should restore all folders. Your files are inside the ``lwrtcfg`` and ``lwrtcustom`` folders. In general, Lawena tries to restore your files: (a) when it's starting, (b) when it's closing, (c) before it starts TF2 and, (d) when TF2 finishes running.
 * If files can't be replaced (you get a failure message) it's in almost every case caused by a process preventing key folders from being moved/deleted, so to avoid deleting or mixing your files, Lawena aborts the operation. Please try the following in order until it's fixed:
+
 1. Close any opened folder in Windows that's related to TF2 folder (``tf/cfg``, ``tf/custom``, and subfolders)
-2. Close any program that could be interfering with TF2 folder
-3. Log off and re-log to Windows (alternatively: Try killing and restarting ``explorer.exe`` from the Task Manager)
-4. Restart your PC
-5. Tell me about it in GitHub issues/Steam
+1. Close any program that could be interfering with TF2 folder
+1. Log off and re-log to Windows (alternatively: Try killing and restarting ``explorer.exe`` from the Task Manager)
+1. Restart your PC
+1. Tell me about it in GitHub issues/Steam
  
 * Check the FAQ below for more info!
 * Please report any [issue](https://github.com/iabarca/lawena-recording-tool/issues) you might find. Also you can use that same page to suggest new features.

@@ -1,6 +1,6 @@
 ![Lawena Recording Tool](http://i.imgur.com/dlRdaeA.png)
 
-**Please read our [Instructions and FAQ](../Instructions) before asking for help, also check out the [Known Issues](#Known_Issues) below!**
+**Please read our [[Instructions|Instructions]] and [[FAQ|FAQ]] before asking for help, also check out the [Known Issues](#Known_Issues) below!**
 
 # What's this?
 
@@ -27,7 +27,7 @@ Easy-to-use and no install required. This tool does not interfere with your regu
 * If you have your own class configs with "bind" command in them, you can lose some of the lawena's own keybindings, because class configs get recorded into the .dem files. Just check out recbindings.cfg and execute the equivalent console command.
 * Selecting your own custom/mystuff/cfg files to load into TF2 can cause loss of recording quality and lawena's keybindings.
 * Some keybindings might be missing, an alternative is to type "startrecording" into the console, otherwise check out you're not playing a demo that rebinds some keys and if it does, edit recbindings.cfg inside lawena cfg folder accordingly to solve it.
-* Custom HUDs can trigger a "Failed to restore files" due to a locked file (Steam/Windows issue?). In case your custom files somehow get misplaced and disappear upon restoring, there are backup archives of your custom files in your tf folder named lawena-user._timestamp_.bak.zip.
+* Custom HUDs can trigger a "Failed to restore files" due to Windows locking a custom font file. In case your custom files somehow get misplaced and disappear upon restoring, there are backup archives of your custom files in your tf folder named lawena-user._timestamp_.bak.zip.
 * Choosing a movie/recording folder with special characters like brackets or accents might confuse Source Recorder and not save any frames. Use simpler path names.
 
 

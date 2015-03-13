@@ -1,6 +1,6 @@
 ![Lawena Recording Tool](http://i.imgur.com/dlRdaeA.png)
 
-**Please read our [[Instructions|Instructions]] and [[FAQ|FAQ]] before asking for help, also check out the [Known Issues](#Known_Issues) below!**
+**Please read our [[Instructions|Instructions]] and [[FAQ|FAQ]] before asking for help, also check out the [Known Issues](#Known Issues) below!**
 
 # What's this?
 

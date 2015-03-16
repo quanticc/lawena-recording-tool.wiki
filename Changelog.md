@@ -1,5 +1,13 @@
 # Current branch ``release-v4.1``
 
+### v4.1.7 [2015-03-16]
+* Including [FontReg](http://code.kliu.org/misc/fontreg/) to register custom HUD fonts in Windows: an attempt to solve font file-locking causing _Failed to replace custom files_ errors
+* Fixes a sound issue on certain maps - ``snd_soundmixer`` command fix
+* Allows enabling or disabling the foggy effect - ``r_pixelfog`` cvar
+* Users with non-standard or invalid Steam installations can now set their path on launch
+* Fixes an error where a user with a missing ``cfg/mov`` folder won't be able to launch the game
+* Limiting min/max values for the ``viewmodel_fov`` spinner
+
 ### v4.1.6 [2015-01-27]
 * Better HUD detection, it should no longer incorrectly mark some custom folders as 'hud'
 * Improved user feedback on folder changes (#51)

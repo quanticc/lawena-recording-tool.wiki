@@ -1,4 +1,11 @@
+##### About Lawena
+
+- [[Features|Features]]
 - [Download the tool](/iabarca/lawena-recording-tool/releases)
-- [[Instructions|Instructions]] and [[FAQ|FAQ]]
+- [[Known Issues|Known Issues]]
+- [[Instructions|Instructions]]
+- [[Frequently Asked Questions|FAQ]]
+
+##### Guides
 - [[How to Compile to .AVI|Synchronize audio and video]]
 

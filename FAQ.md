@@ -8,7 +8,11 @@ It is possible that the P bind is lost due to own scripts or demos (since they r
 
 ### TF2 is crashing when it's run from the tool! What can I do?
 
-First, **Validate** your game cache and retry. It solves almost all crashing issues reported yet. If it persists, contact me in Steam or report an [issue](https://github.com/iabarca/lawena-recording-tool/issues) with the ``lawena.log`` file that the tool created and we'll figure it out together.
+Try the following until it's fixed:
+1. Go to your Steam library and Validate your game cache (you might have a default file missing)
+2. Watch your demo using ``mat_queue_mode 1`` in your console (fixes multithreading issues)
+3. Temporarily rename or remove the ``recording.cfg`` file inside Lawena folder before running the game. Crashes might be related to graphic configuration set by that cfg file.
+4. Come to our [chat](https://gitter.im/iabarca/lawena-recording-tool) and let me know about it, or report an [issue](https://github.com/iabarca/lawena-recording-tool/issues) with the ``lawena.log`` file that the tool created and we'll figure it out together.
 
 ### The tool is asking me for permission to edit my registry! Is this normal?
 

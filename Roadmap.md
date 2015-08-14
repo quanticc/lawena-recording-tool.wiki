@@ -5,7 +5,7 @@
 ## `master`
 Tagged releases from v4.1.x are merged into this branch. (Latest: v4.1.7)
 ## `javafx`
-**Develop branch**. Currently active branch and a complete rewrite of the program, JavaFX 8, collecting features from branch v4.x but using a different project structure.
+**Develop branch** for v5.0.0. Currently active branch and a complete rewrite of the program, JavaFX 8, collecting features from branch v4.x but using a different project structure.
 ## `v4.x`
 This branch tracks the progress towards next 4.x release. Currently contains a very simple working version for CS:GO, a new VDM tab and the use of symlinks as an experiment. Not up-to-date to latest TF2 changes.
 

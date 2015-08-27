@@ -3,7 +3,7 @@
 ## `v4.1.x`
 **Default branch**. This branch is for maintenance of v4.1.x series. Almost all of Lawena users are in this branch. Deployment is almost continuous when a new commit is pushed, with the alternative of deploying it in a different auto-updater branch.
 ## `master`
-Tagged releases from v4.1.x are merged into this branch. (Latest: v4.1.7)
+Tagged releases from v4.1.x are merged into this branch.
 ## `javafx`
 **Development branch** for v5.0.0. Currently active branch and a complete rewrite of the program, JavaFX 8, collecting features from branch v4.x but using a different project structure. [Screenshot](https://dl.dropboxusercontent.com/u/74380/lawena/lawena_v5.png)
 

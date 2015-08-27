@@ -1,7 +1,7 @@
 # Current branch ``release-v4.1``
 
 ## v4.1.8
-*Released on 2015-08-19
+*Released on 2015-08-19*
 * Removed a couple of HUD panels
 * Automated custom HUD font registration can be disabled
 * Fixed an issue with deleting movie segments (#64)

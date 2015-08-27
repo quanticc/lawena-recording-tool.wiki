@@ -1,6 +1,6 @@
 ## About this page
-Here is a list of known issues while using Lawena Recording Tool. It is divided in the following categories:
-* _Avoidable_: Your standard "known issues". As long as you're aware of this you should not have any problems.
+Here is a list of known issues while using Lawena Recording Tool. All of them come with a workaround of varying complexity. It is divided in the following categories:
+* _Avoidable_: As long as you're aware of this you should not have any problems.
 * _Uncertain solution_: Depends on your particular setup. Sometimes it's a threading issue, or the demo is just too taxing for the engine and/or your system.
 * _Manual fix required_: Unfortunately the tool cannot fix these for you, should they occur.
 * _Mostly fixed_: Issues almost leaving this page! They could still be triggered in certain situations though.

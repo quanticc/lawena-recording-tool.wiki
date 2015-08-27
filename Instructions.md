@@ -1,6 +1,6 @@
 # Installation and use
 
-* Make sure you have [latest Java](https://java.com/es/download/) installed
+* Make sure you have [latest Java](https://java.com/download/) installed
 * Extract the ``.zip`` to a clean folder
 * Run ``lawena.exe``, the updater should run and it will automatically launch the tool
 * Your TF2 directory should be auto-detected (you can always change it from the "File" menu in the UI)

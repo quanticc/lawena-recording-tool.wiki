@@ -1,5 +1,14 @@
 # Current branch ``release-v4.1``
 
+## v4.1.8
+*Released on 2015-08-19
+* Removed a couple of HUD panels
+* Automated custom HUD font registration can be disabled
+* Fixed an issue with deleting movie segments (#64)
+* Fixed cases where an attempt to create a folder might interrupt launch
+* Allowing non-standard Steam installation folders
+* Removed ``r_pixelfog`` as it does not work as expected (#59, #61)
+
 ## v4.1.7
 *Released on 2015-03-16*
 * Including [FontReg](http://code.kliu.org/misc/fontreg/) to register custom HUD fonts in Windows: an attempt to solve font file-locking causing _Failed to replace custom files_ errors

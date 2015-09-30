@@ -1,4 +1,4 @@
-Collection of commands that help your movie creation process. Lines starting with ``alias`` are to lock a certain value in case you have a config that tries to overwrite them while your demo is playing.
+Collection of commands that help your movie creation process. Lines starting with ``alias`` are used to lock a certain value in case you have a config that tries to overwrite them while your demo is playing.
 
 ## Force gibs/blood
 ```

@@ -5,6 +5,7 @@
 - [[Known Issues|Known Issues]]
 - [[Instructions|Instructions]]
 - [[Frequently Asked Questions|FAQ]]
+- [[Helpful Commands|Helpful commands]]
 
 ##### Guides
 - [[How to Compile to .AVI|Synchronize audio and video]]

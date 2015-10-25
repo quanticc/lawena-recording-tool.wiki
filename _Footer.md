@@ -1,1 +1,1 @@
-_Lawena Recording Tool_ [project page](http://iabarca.github.io/lawena-recording-tool/)
+[Return to Project Page](http://lawena.github.io/)

@@ -1,5 +1,17 @@
 # Current branch ``release-v4.1``
 
+## v4.1.9
+*Released on 2015-11-23*
+* Uses ``cl_autoreload 0`` in auto-generated settings, might fix animation issues (#65)
+* Removed taunt panel from built-in recording HUDs
+* Correctly restores game folders if they are symbolic links (#67)
+* Launching game through ``hl2.exe`` instead of using Steam to avoid extra launch parameters. Old behavior is available in the *Advanced - Launch using Steam* menu item (#68)
+* Removing ``-dxlevel`` if ``+mat_dxlevel`` is found in launch parameters (#69)
+* Crosshair switch disabler will also disable the ``crosshair`` command
+* Bumped recording segment limit to 26 (from 16)
+* Fixed a potential crash on launch
+* Fixed an exception while restoring folders
+
 ## v4.1.8
 *Released on 2015-08-19*
 * Removed a couple of HUD panels

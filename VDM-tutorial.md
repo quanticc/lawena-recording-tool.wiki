@@ -6,7 +6,7 @@ VDM files are files which control the playback flow of a demo file. In a VDM fil
 
 ## What is the use of VDM files?
 
-The nature of the files makes it so that you can specify, for example, that the demo file should jump to a certain tick when it begins playback and start recording from there, only to stop at another tick, and then jump to yet another tick and repeat the process. Not only that, it is also possible to start playing a different demo from the first one. You can see how that is beneficial to movie makers, since it gives them the power to partially automatize their workflow.
+The nature of the files makes it so that you can specify, for example, that the demo file should jump to a certain tick when it begins playback and start recording from there, only to stop at another tick, and then jump to yet another tick and repeat the process. Not only that, it is also possible to start playing a different demo from the first one. You can see how that is beneficial to movie makers, since it gives them the power to partially automate their workflow.
 
 ## What is the drawback of VDM files?
 

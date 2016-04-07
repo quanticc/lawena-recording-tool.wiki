@@ -7,7 +7,12 @@
 * Disabling hitsounds will also include the `tf_dingalingaling_lasthit` cvar.
 
 ## v4.1.10
-*Released on 2016-04-07*
+*Released on 2016-01-22*
+* Not requiring Steam directory to launch the game anymore
+* Allows resizing of custom settings dialog (#72)
+* By default, backups are always kept now. They are not deleted when files were successfully restored like before. All backups are saved in your `tf` folder, they are named using this pattern: `lawena-user.timestamp.bak.zip`.
+* Launcher will try to enforce single instance mode to avoid having two Lawena applications running at the same time.
+* Fixed an error when saving settings.
 
 ## v4.1.9
 *Released on 2015-11-23*

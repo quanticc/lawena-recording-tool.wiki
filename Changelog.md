@@ -1,5 +1,14 @@
 # Current branch ``release-v4.1``
 
+## v4.1.11
+*Released on 2016-04-07*
+* **Fixes some non-random demo crashes**. Lawena will use a copy of your own `config.cfg` as a base file for settings. It's enabled by default and can be disabled from the Advanced menu, option "Crash Fix".
+* Updated the included VPK files.
+* Disabling hitsounds will also include the `tf_dingalingaling_lasthit` cvar.
+
+## v4.1.10
+*Released on 2016-04-07*
+
 ## v4.1.9
 *Released on 2015-11-23*
 * Uses ``cl_autoreload 0`` in auto-generated settings, might fix animation issues (#65)

@@ -1,5 +1,17 @@
 # Current branch ``release-v4.1``
 
+## v4.1.13
+*Released on 2016-07-13*
+* Small update that fixes built-in HUDs for the matchmaking update.
+
+## v4.1.12
+*Released on 2016-06-25*
+* Fix timers in included [recording HUDs](https://github.com/Kuw/recordinghuds)
+* [Half-Life Advanced Effects (HLAE)](http://www.advancedfx.org/) Support.
+* Support to add custom settings through a file called **custom.cfg**. Can be used to override Lawena binds or aliases without them being reverted after an update changes the original files.
+* Fix recording slots 16 through 26 not working properly.
+* Not forcing a change to read-only configs anymore.
+
 ## v4.1.11
 *Released on 2016-04-07*
 * **Fixes some non-random demo crashes**. Lawena will use a copy of your own `config.cfg` as a base file for settings. It's enabled by default and can be disabled from the Advanced menu, option "Crash Fix".

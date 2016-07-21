@@ -3,10 +3,7 @@
 ## `master`
 Tagged releases from v4.1.x are merged into this branch.
 ## `lwrt-5.x`
-**Development branch** for v5.0.0. Complete rewrite of the program, JavaFX 8 + Spring Boot.
+**Development branch** for v5.0.0. Complete rewrite of the program using JavaFX 8
 
 ## `v4.x`
 This branch tracks the progress towards next 4.x release. Currently contains a very simple working version for CS:GO, a new VDM tab and the use of symlinks as an experiment. Not up-to-date to latest TF2 changes.
-
-# Features and ideas board
-https://trello.com/b/PlgPvTI8/lawena-recording-tool

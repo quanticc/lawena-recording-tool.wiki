@@ -6,7 +6,7 @@
 
 ## v4.1.12
 *Released on 2016-06-25*
-* Fix timers in included [recording HUDs](https://github.com/Kuw/recordinghuds)
+* Fix timers in included recording HUDs.
 * [Half-Life Advanced Effects (HLAE)](http://www.advancedfx.org/) Support.
 * Support to add custom settings through a file called **custom.cfg**. Can be used to override Lawena binds or aliases without them being reverted after an update changes the original files.
 * Fix recording slots 16 through 26 not working properly.

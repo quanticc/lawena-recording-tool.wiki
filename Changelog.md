@@ -1,5 +1,13 @@
 # Current branch ``release-v4.1``
 
+## v4.1.14
+*Released on 2016-07-25*
+* Launcher now requires Java 8 to be installed.
+* Main menu for Killnotices only and Medic HUDs now has a **Recording Tools** menu.
+* Better VDM generation for users that interact with HLAE or otherwise need to run certain commands just before recording.
+* Fixed an issue where using default HUD would break the launch entirely (#84)
+* Fixed an issue where negative tick values could be written to generated VDMs.
+
 ## v4.1.13
 *Released on 2016-07-13*
 * Small update that fixes built-in HUDs for the matchmaking update.

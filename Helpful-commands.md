@@ -1,5 +1,8 @@
 Collection of commands that help your movie creation process. Lines starting with ``alias`` are used to lock a certain value in case you have a config that tries to overwrite them while your demo is playing.
 
+## Disable tutorial/help prompts
+```
+
 ## Force gibs/blood
 ```
 violence_agibs 1
